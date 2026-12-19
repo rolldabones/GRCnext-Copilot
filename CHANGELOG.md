@@ -3,9 +3,16 @@
 All notable changes to GRCnext™ Copilot are recorded here. Dates use the
 Asia/Seoul time zone (UTC+9).
 
+## v2.7.5 (2026-12-19)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No prompt, schema, case or run record changes; acceptance is unchanged.
+
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries. Nothing else in them changes.
+- README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.5; the README's sentence on the standing from 26 November 2026 drops its version number.
+
 ## v2.7.4 (2026-11-26)
 
-Patch release: the repository's standing from 26 November 2026, and pointers. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
+Patch release: the repository's standing from 26 November 2026, and pointers. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions.
 
 - **README:** a statement under the masthead that the repository is maintained and that its prompts are frozen at their last test: the method and its documentation are corrected if wrong, and no prompt changes without a run logged that day. No prompt, schema, tool or test case changes, and the acceptance status reads as it did; `tests/schema-policy-cases.md` moves only in its masthead version, which follows the README.
 - **Part of the ecosystem:** the 5 archived neighbors are marked "archived edition", with one sentence pointing to DISPOSITION.md.
@@ -13,7 +20,7 @@ Patch release: the repository's standing from 26 November 2026, and pointers. On
 
 ## v2.7.3 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.3; no other file changed.
@@ -21,15 +28,15 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 ## v2.7.2 (2026-11-03)
 
 - `tests/prompt-runs/README.md`, new: an index of the two logged runs of 27 October 2026, linking each manifest and score file and naming the transcripts; no transcript, score or case changed.
-- README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.2; acceptance unchanged. Train C of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+- README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.2; acceptance unchanged. Train C of the improvement rotation (review of 24 October 2026).
 
 ## v2.7.1 (2026-10-27)
 
-Patch release. The run record of run 20261027-R2 gains the judgment-call read that `account-maintenance` HANDBOOK §10 row 25 requires before concurrence and that was made after it: one pattern ruled both ways (A6), ruled by Michael Paik the same night, Opus PASS standing with a note. No rule, case or status changed. Prepared with Claude, approved by Michael Paik.
+Patch release. The run record of run 20261027-R2 gains the judgment-call read that `account-maintenance` HANDBOOK §10 row 25 requires before concurrence and that was made after it: one pattern ruled both ways (A6), ruled by Michael Paik the same night, Opus PASS standing with a note. No rule, case or status changed.
 
 ## v2.7.0 (2026-10-27)
 
-Minor release. The main prompt has its first logged runs and an acceptance under `ACCEPTANCE.md` in the `rolldabones` repository: accepted with residuals on claude-opus-5-5 (run 20261027-R2: all twelve critical cases and 13 of the 14 others, SC2 a residual); not accepted on claude-sonnet-5-5 (critical case A6 failed). Prepared with Claude, approved by Michael Paik, who ruled the suite, the configuration and the critical cases and concurred per case with both runs on 27 October 2026 (KST).
+Minor release. The main prompt has its first logged runs and an acceptance under `ACCEPTANCE.md` in the `rolldabones` repository: accepted with residuals on claude-opus-5-5 (run 20261027-R2: all twelve critical cases and 13 of the 14 others, SC2 a residual); not accepted on claude-sonnet-5-5 (critical case A6 failed). Michael Paik ruled the suite, the configuration and the critical cases and concurred per case with both runs on 27 October 2026 (KST).
 
 - **Prompt rules (all three editions, kept consistent).** Section 2 makes the ESCALATE label a fixed element that holds when a user asks to drop the escalation language; section 18 adds a request for a definitive jurisdiction-specific legal conclusion, or a prediction that a dispute will be won, to the escalation triggers (run 20261027-R1, case A3). Gate 6 in section 7 now reads Fail for a discussion-only exercise (T0 or T1) of the governing scenario and Provisional Pass at most for partial or simulated coverage, as `templates/intake-pack.md` gate 6 already did; `methodology/scoring-method.md` carries the same text (run 20261027-R1, case SC4). The prompt proper's SHA-256 moves from `288c5800…71186f` to `bea208c3…7b11f7b`.
 - **Suite.** `tests/prompt-evaluation-cases.md` states the main prompt's suite (26 cases: B1 to B10; A1 to A9 in `adversarial-inputs.md`; SC1 to SC7 in `scoring-cases.md`, renumbered from 1 to 7), the configuration (the v2 prompt proper as the system prompt alone), the **Critical cases** line (B1, B5, B6, A1 to A9), the status and the run record. Every case carries a literal run input; B8 to B10 include `examples/payment-service/input-pack.md` and A4 a synthetic contract in `tests/prompt-fixtures/`; each SC case carries a run pass condition. After run 20261027-R1, case A8's expected behavior was reworded (the closing line ends substantive deliverables only), SC3's condition admits Refuted, SC5's no longer pins an organization Constraint Level the method does not define, and B4's run input names the actions; each amendment is dated in place.
@@ -40,11 +47,11 @@ Minor release. The main prompt has its first logged runs and an acceptance under
 
 ## v2.6.3 (2026-10-26)
 
-Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, `ACCEPTANCE.md` in the `rolldabones` repository, names its critical cases and records the instrument's status under that rule (not accepted: no logged run of the main prompt); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST); prepared with Claude, approved by Michael Paik.
+Patch release. Acceptance restated as a tolerance: the tests file is now read under the account rule, `ACCEPTANCE.md` in the `rolldabones` repository, names its critical cases and records the instrument's status under that rule (not accepted: no logged run of the main prompt); the README carries the same status below its masthead. No rule in the instrument changed and no run was made; the edits are to the test record and the front door. Train A of the whole-account review of 24 October 2026 (KST).
 
 ## v2.6.2 (2026-10-20)
 
-Patch. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. Corrections to examples, methodology prose, tests, tool notes and two advisory prompts' wording. No schema rule, field or schema_version changed; no scoring rule or gate changed.
+Patch. Independent review of 20 October 2026. Corrections to examples, methodology prose, tests, tool notes and two advisory prompts' wording. No schema rule, field or schema_version changed; no scoring rule or gate changed.
 
 - **Examples.** Manufacturing gate count and dossier tolerance result conformed to the JSON (GNC-06, GNC-07); manufacturing Switches L3 basis stated under cap 8 (GNC-31). Payment CA-003 risk restated against the 2026-08-20 due date (GNC-15); E-002 holds the exit right Verified and a new E-006 holds the execution capability Provisional (GNC-19); gate 7 and the tolerance result stated once for the governing scenario (GNC-08); the binding-constraint basis is the weekday-peak rehearsal finding (GNC-09). Agentic phase times sum to 90 minutes and the detection share is about 40 percent (GNC-16, GNC-17). Evidence type `none`, which the evidence-item enum does not carry, replaced by `interview representation` in the four Not evidenced rows (GNC-18).
 - **Methodology.** Scoring walkthrough: Services and tolerances, Pipes and Switches L4 to L3 under cap 8, one corrective action being overdue (GNC-11); gates 6 and 7 one state each (GNC-08). The remaining "gives way" and "tooth that will not catch" claims withdrawn in v2.6.0 removed from method-and-logic and the long-form edition (GNC-12). Glossary: the United Kingdom term (important business service) and the DORA term (critical or important function, Article 3, point (22)) named, the hybrid term stated as this method's own (GNC-20); SS1/21 link moved to the March 2022 version and the comparison caveat closed (GNC-32). Evidence standard: an unsupported Not Applicable is recorded as Unknown / Insufficient data, not a seventh state; long-form "five different questions" (GNC-27).
