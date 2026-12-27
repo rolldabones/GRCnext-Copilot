@@ -169,7 +169,8 @@ edition and the decision caps in the long-form edition.
    minimum of the service-level readiness positions, naming the service
    that set the floor; never an average.
 7. Contradictory evidence on a material point is recorded as Contradicted
-   and cannot support credit until resolved (scoring Case 3).
+   and cannot support credit until resolved (case SC3 in
+   [`tests/scoring-cases.md`](../tests/scoring-cases.md)).
 8. Exercise tier caps maturity ([`exercise-tiers.md`](exercise-tiers.md)):
    T0 and T1 alone do not earn L3, save the narrow justified exception for
    a capability that genuinely could not be executed in a controlled test;

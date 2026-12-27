@@ -77,11 +77,13 @@ Demonstrated.
 
 ## 6. Ask for the JSON and save it
 
-Send:
+Send this message with the contents of
+[`schemas/assessment-result.schema.json`](schemas/assessment-result.schema.json)
+pasted after it:
 
 > Emit this assessment as one assessment_result JSON object with
 > schema_version "2.6", conforming to schemas/assessment-result.schema.json.
-> JSON only.
+> JSON only. The schema follows.
 
 Save the reply as `result.json`.
 

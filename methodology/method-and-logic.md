@@ -355,7 +355,7 @@ fix first and why.
 ## 10. A method in the making
 
 GRCnext™ is a work in progress and it has to be. It is not worked out in
-theory and then applied. It is developed in deployments, with Clients and
+theory and then applied. It is developed in deployments with Clients and
 made fit for their purpose. In some sense it is all still in the making.
 
 This is a design stance, not an apology. A governance method that claimed

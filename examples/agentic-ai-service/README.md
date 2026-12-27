@@ -37,8 +37,6 @@ materially incorrect or stalled automated action, not at detection.
   ability to intervene within tolerance. See [`assessment.md`](assessment.md).
 - How the execution clock exposes a control that works in principle but
   is too slow in practice.
-- How the same system is scored as Pipe, Switch and decision actor without
-  double counting.
 - The synthetic evidence inputs keyed to the eight gates, in
   [`input-pack.md`](input-pack.md), and the assessment as an
   `assessment_result` payload, in

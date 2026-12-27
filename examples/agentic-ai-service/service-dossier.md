@@ -179,8 +179,9 @@ For Vendor M, the leading concentration.
 - Evidence pack: Disable event log, handover record, timing record,
   monitoring alerts.
 - Findings: The kill switch works quickly, but detection plus human
-  assumption of control exceeds tolerance. Detection latency of 25 minutes
-  and reviewer ramp-up dominate the clock. The AI overlay elements below
+  assumption of control exceeds tolerance. Detection (25 minutes) and
+  the steps from interpretation through communication (about 50 minutes)
+  dominate the clock. The AI overlay elements below
   are only partly satisfied.
 - Corrective actions: Reduce detection latency. Prove reviewer capacity to
   assume control within tolerance. Build and validate provider

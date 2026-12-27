@@ -318,8 +318,9 @@ profiles are never collapsed into the single organization number.
 
 ## Case SC6: the full profile is reported, never collapsed
 
-This case confirms the worked walkthrough in
-`methodology/scoring-method.md`.
+This case is a variant of the worked walkthrough in
+`methodology/scoring-method.md`: here the exit has not been rehearsed and
+stabilization comes at 8 hours. The scores and the decision are the same.
 
 Inputs.
 

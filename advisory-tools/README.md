@@ -1,6 +1,6 @@
 # GRCnext™ Advisory Tools Suite - Model-Agnostic Prompts
 
-**Suite version:** 1.5 · **Repo:** GRCnext™ Copilot v2.6.2 · **Source design:** a MindStudio design brief (not published)
+**Suite version:** 1.5 · **Last amended in:** GRCnext™ Copilot v2.6.2 · **Source design:** a MindStudio design brief (not published)
 
 Amended 18 October 2026 (KST) in GRCnext™ Copilot v2.6.0: milestones against each service's own tolerance replace the former fixed window; one verdict scale (Demonstrated, Conditionally Demonstrated, Not Demonstrated); evidence state Not evidenced; Primitives in the suite table added; one interchange map; Custom GPT route and the unpublished design brief pointer dropped; draft tag dropped.
 

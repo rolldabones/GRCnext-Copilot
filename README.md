@@ -2,7 +2,7 @@
 
 **An evidence-led assistant for governance, risk management and compliance assessment and design.**
 
-**Version 2.7.5 · 19 December 2026 · License: [CC BY-NC-SA 4.0](LICENSE) · Changes: [CHANGELOG.md](CHANGELOG.md)**
+**Version 2.7.6 · 28 December 2026 · License: [CC BY-NC-SA 4.0](LICENSE) · Changes: [CHANGELOG.md](CHANGELOG.md)**
 
 **From 26 November 2026 this repository is maintained and its prompts are frozen at their last test** ([DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md)). The method and its documentation are corrected if they are wrong. No prompt changes without a run logged that day under [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), and no run is scheduled.
 
@@ -170,7 +170,7 @@ Commercial use, including a Client's use in its own operations, is set out in [L
 
 ## How to Cite
 
-> Paik, Son-U Michael. *GRCnext™ Copilot*, v2.7.5. GRC Solutions Korea, 2026. https://github.com/rolldabones/GRCnext-Copilot
+> Paik, Son-U Michael. *GRCnext™ Copilot*, v2.7.6. GRC Solutions Korea, 2026. https://github.com/rolldabones/GRCnext-Copilot
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 

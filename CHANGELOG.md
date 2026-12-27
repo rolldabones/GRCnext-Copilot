@@ -3,6 +3,17 @@
 All notable changes to GRCnext™ Copilot are recorded here. Dates use the
 Asia/Seoul time zone (UTC+9).
 
+## v2.7.6 (2026-12-28)
+
+Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. No prompt, schema, run input or run record changes; acceptance is unchanged.
+
+- **`START-HERE.md`:** step 1 loads the schema that step 6 asks the assistant to follow. **`CONTRIBUTING.md`:** says that the prompts are frozen without a run logged that day, and the validation command leaves out the index file.
+- **`examples/agentic-ai-service/`:** the recovery timing agrees with its own parts, and the README no longer promises an account of scoring that the example does not give. **`examples/manufacturing-service/assessment.md`:** manual control is not credited, because it is not evidenced.
+- **`methodology/`:** one comma and one case number. **`advisory-tools/README.md`:** states the release in which the suite last changed.
+- **`tests/scoring-cases.md`:** a note beside SC6 says how it differs from the walkthrough. **`tests/score_prompt_cases.py`:** cites ACCEPTANCE.md v1.2.0 and says what it does not compare.
+- **`tools/check_fixtures.py`:** a missing fixture folder or index is reported as MISSING with exit status 2. Until now it passed. Proved by planted defect; 41 fixtures checked, none mismatched.
+- README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.6.
+
 ## v2.7.5 (2026-12-19)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No prompt, schema, case or run record changes; acceptance is unchanged.

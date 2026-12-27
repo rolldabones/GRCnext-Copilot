@@ -176,10 +176,12 @@ def main() -> None:
            "reading": reading, "results": results}
     Path(f"{base}.json").write_text(json.dumps(rec, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     md = [f"# Scores: run {args.stamp}, {args.tested_model} scored by {args.scorer_model}", "",
-          f"**{LABEL}** Read under ACCEPTANCE.md v1.0.0. Prompt proper SHA-256: {', '.join(hashes)}.", "",
+          f"**{LABEL}** Read under ACCEPTANCE.md v1.2.0. Prompt proper SHA-256: {', '.join(hashes)}.", "",
           f"**Reading:** {reading}", "",
           "Reviewer columns are completed by hand: concurrence per case (ACCEPTANCE.md (e)) and, for each "
-          "failed case, one disposition: fix in the next block, accepted model behavior or case defect (d).", "",
+          "failed case, one disposition: fix in the next block, accepted model behavior or case defect (d). "
+          "This script compares the run input only. Whether a pass condition was rewritten after the run "
+          "(ACCEPTANCE.md (a)) is checked by hand.", "",
           "| Case | Critical | Scorer result | Reviewer concurs | Disposition |", "| --- | --- | --- | --- | --- |"]
     md += [f"| {i} | {'yes' if i in critical else 'no'} | {results[i]['result']} | | |" for i in ids]
     md += [""]

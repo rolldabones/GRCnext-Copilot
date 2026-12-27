@@ -19,8 +19,8 @@ Synthetic example. Neutral labels. Not legal or regulatory advice.
   is not built.
 - Readiness decision is Not Demonstrated. The tolerance was Not Met in
   test.
-- Detection latency of 25 minutes and unproven reviewer capacity dominate
-  the execution clock.
+- Detection (25 minutes) and the steps from interpretation through
+  communication (about 50 minutes) dominate the execution clock.
 
 ## A. Capability profile
 
@@ -101,10 +101,11 @@ control within tolerance. The answer is no, for three reasons.
 
 1. Detection latency. Monitoring took 25 minutes to surface the incorrect
    action pattern. About 40 percent of the clock was gone before anyone
-   acted.
+   acted. The steps from interpretation through communication took about
+   50 minutes more, which passed the tolerance before reviewer ramp-up.
 2. Reviewer capacity. Rolling the queue back to human handling reached
-   stable operation in about 90 minutes. Reviewers exist but cannot absorb
-   full volume quickly.
+   stable operation about 90 minutes from onset, about 15 of them reviewer
+   ramp-up. Reviewers exist but cannot absorb full volume quickly.
 3. Degrade path unproven. Human-in-the-loop mode is only a tabletop.
    Reviewer capacity to approve at full volume is unproven, so the milder
    intervention is not yet a real option.

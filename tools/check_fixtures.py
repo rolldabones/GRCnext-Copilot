@@ -35,22 +35,34 @@ import validate  # noqa: E402
 EV = os.path.join(ROOT, "tests", "evaluation-set")
 
 
+def found(*parts):
+    """The files a pattern matches, or the pattern itself, which run() reports as MISSING."""
+    pattern = os.path.join(*parts)
+    return sorted(glob.glob(pattern)) or [pattern]
+
+
 def items(tmp):
-    for f in sorted(glob.glob(os.path.join(EV, "fixtures", "clean-bases", "*.json"))):
+    for f in found(EV, "fixtures", "clean-bases", "*.json"):
         yield f, "ACCEPT", None
     for sub, key in (("policy-cases", "expected_schema_verdict"), ("eval-2026-10-13-02", "expected"), ("v2.6.0", "expected")):
-        with open(os.path.join(EV, "fixtures", sub, "index.json"), encoding="utf-8") as fh:
+        index = os.path.join(EV, "fixtures", sub, "index.json")
+        if not os.path.exists(index):
+            yield index, "MISSING", None
+            continue
+        with open(index, encoding="utf-8") as fh:
             for case in json.load(fh):
                 yield os.path.join(EV, case["file"]), case[key], case.get("rule")
-    for f in sorted(glob.glob(os.path.join(EV, "fixtures", "run-inputs", "E4-*.json"))):
+    for f in found(EV, "fixtures", "run-inputs", "E4-*.json"):
         yield f, "ACCEPT", None
     ex = sorted(glob.glob(os.path.join(ROOT, "examples", "*", "assessment-result.json")))
     if not ex:
         yield os.path.join(ROOT, "examples", "*", "assessment-result.json"), "MISSING", None
     for f in ex:
         yield f, "ACCEPT", None
-    prompts = sorted(glob.glob(os.path.join(ROOT, "advisory-tools", "0*.md")))
-    for p in prompts:
+    for p in found(ROOT, "advisory-tools", "0*.md"):
+        if not os.path.exists(p):
+            yield p, "MISSING", None
+            continue
         with open(p, encoding="utf-8") as fh:
             blocks = re.findall(r"```json\n(.*?)\n```", fh.read(), re.S)
         if not blocks:

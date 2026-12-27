@@ -34,9 +34,9 @@ Synthetic example. Neutral labels. Not legal, safety or regulatory advice.
 
 Constraint Level = minimum of Pipes (3), Switches (3), Exits (1) = 1.
 
-The exit is the fatal weakness. The plant can stop safely and can limp on
-degraded control for a while, but it cannot leave Vendor R within
-tolerance, and buffer stock only postpones the problem.
+The exit is the fatal weakness. The plant can stop safely. Its
+degraded control is unproven on the line. The plant cannot leave Vendor R
+within tolerance and buffer stock only postpones the problem.
 
 Binding constraint. For the governing supplier-loss scenario it is gate
 5 (executable exit for the leading concentration), which is a Fail: no
