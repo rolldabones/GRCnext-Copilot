@@ -3,11 +3,21 @@
 All notable changes to GRCnext™ Copilot are recorded here. Dates use the
 Asia/Seoul time zone (UTC+9).
 
+## v2.7.7 (2026-12-28)
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. No prompt, schema, run input or run record changes; acceptance is unchanged.
+
+- **`methodology/scoring-method.md`:** the readiness decision follows from the gates and the exercise evidence, as `method-and-logic.md` says, and not from the Constraint Level.
+- **`START-HERE.md`:** the payment example lists all four items not supplied. **`examples/agentic-ai-service/assessment.md`:** 25 minutes is about 40 percent of the tolerance and not of the clock.
+- **`tests/score_prompt_cases.py`:** cites ACCEPTANCE.md v1.2.1.
+- The first item of the v2.7.6 entry below described two changes wrongly; it is corrected in place.
+- README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.7.
+
 ## v2.7.6 (2026-12-28)
 
 Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. No prompt, schema, run input or run record changes; acceptance is unchanged.
 
-- **`START-HERE.md`:** step 1 loads the schema that step 6 asks the assistant to follow. **`CONTRIBUTING.md`:** says that the prompts are frozen without a run logged that day, and the validation command leaves out the index file.
+- **`START-HERE.md`:** step 6 sends the schema that it asks the assistant to follow. **`CONTRIBUTING.md`:** says that no frozen prompt changes without a run logged that day, and the validation command leaves out the index file.
 - **`examples/agentic-ai-service/`:** the recovery timing agrees with its own parts, and the README no longer promises an account of scoring that the example does not give. **`examples/manufacturing-service/assessment.md`:** manual control is not credited, because it is not evidenced.
 - **`methodology/`:** one comma and one case number. **`advisory-tools/README.md`:** states the release in which the suite last changed.
 - **`tests/scoring-cases.md`:** a note beside SC6 says how it differs from the walkthrough. **`tests/score_prompt_cases.py`:** cites ACCEPTANCE.md v1.2.0 and says what it does not compare.

@@ -192,8 +192,8 @@ For each service:
 4. Set evidence confidence from the quality and freshness of the
    supporting evidence, weighted by Domains 5 and 6.
 5. Classify the eight gates.
-6. Derive the readiness decision from the gates, the Constraint Level and
-   the exercise evidence, within the decision caps.
+6. Derive the readiness decision from the gates and the exercise
+   evidence, within the decision caps.
 7. State the tolerance result with clock-start (onset) and clock-stop
    events.
 

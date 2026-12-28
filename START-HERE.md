@@ -57,7 +57,8 @@ For the payment example, expect an initial gate view that flags the
 tolerance's clock start (the approved text names detection) and the
 exit's lack of an end-to-end rehearsal, and an evidence request for
 what the pack lists as not supplied: the exit rehearsal, the substitute
-gateway's peak capacity and a re-approved onset clock.
+gateway's peak capacity, a re-approved onset clock and a live
+authorization record for SW-002.
 
 ## 5. Supply evidence, receive the developed assessment
 

@@ -100,7 +100,7 @@ The AI overlay resolves to one governing question: can a human assume
 control within tolerance. The answer is no, for three reasons.
 
 1. Detection latency. Monitoring took 25 minutes to surface the incorrect
-   action pattern. About 40 percent of the clock was gone before anyone
+   action pattern. About 40 percent of the tolerance was gone before anyone
    acted. The steps from interpretation through communication took about
    50 minutes more, which passed the tolerance before reviewer ramp-up.
 2. Reviewer capacity. Rolling the queue back to human handling reached
