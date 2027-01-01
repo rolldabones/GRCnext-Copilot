@@ -6,7 +6,7 @@ Amended 18 October 2026 (KST) in GRCnext™ Copilot v2.6.0: milestones against e
 
 Six standalone system prompts implementing the Pipes, Switches, Exits methodology in any current assistant, with execution measured against each critical service's own impact tolerance from the onset of disruption. Each file is self-contained: paste one prompt as the system prompt or project instructions of any current assistant. No plugins, code execution, browsing, memory or vendor features are assumed.
 
-**Not yet behaviorally validated.** Run 2, which [`../tests/advisory-suite-cases.md`](../tests/advisory-suite-cases.md) requires before the suite prompts are relied on, has not been run. Run 1 (13 October 2026) tested Switch Registry 1.1 and Exit Prover 1.1 only; Pipes Mapper, Treasury Reroute Planner, Data Switchboard Planner and the Clean Market Exit Kit have no behavioral run. The Switch Registry 1.5 and Clean Market Exit Kit 1.2 amendments of 20 October 2026 are not accepted pending a logged run.
+**Prototypes.** The six prompts are published to be read, adapted and tested, and are not to be relied on as they stand. Run 2, which [`../tests/advisory-suite-cases.md`](../tests/advisory-suite-cases.md) requires before the suite prompts are relied on, has not been run. Run 1 (13 October 2026) tested Switch Registry 1.1 and Exit Prover 1.1 only; Pipes Mapper, Treasury Reroute Planner, Data Switchboard Planner and the Clean Market Exit Kit have no behavioral run. The Switch Registry 1.5 and Clean Market Exit Kit 1.2 amendments of 20 October 2026 have no logged run.
 
 Amended 20 October 2026 (KST) in GRCnext™ Copilot v2.6.2 (suite 1.5): Switch Registry 1.5 and Clean Market Exit Kit 1.2; validation status stated.
 

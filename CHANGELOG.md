@@ -3,6 +3,13 @@
 All notable changes to GRCnext™ Copilot are recorded here. Dates use the
 Asia/Seoul time zone (UTC+9).
 
+## v2.7.8 (2027-01-02)
+
+Patch release: the name of a status, on Michael Paik's ruling of 2 January 2027 (KST). No prompt, schema, run input or run record changes, and no result changes.
+
+- **`README.md`** and **`advisory-tools/README.md`:** Prototype in place of Not accepted, no acceptance and Not yet behaviorally validated, as ACCEPTANCE.md v1.3.0 names the status. Both still say which case failed and which run has not been made. The prompt files keep the earlier words in their amendment lines, because the prompts are frozen.
+- README, `tests/schema-policy-cases.md` and `CITATION.cff` to v2.7.8.
+
 ## v2.7.7 (2026-12-28)
 
 Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. No prompt, schema, run input or run record changes; acceptance is unchanged.

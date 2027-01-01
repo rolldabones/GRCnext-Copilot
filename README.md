@@ -2,11 +2,11 @@
 
 **An evidence-led assistant for governance, risk management and compliance assessment and design.**
 
-**Version 2.7.7 · 28 December 2026 · License: [CC BY-NC-SA 4.0](LICENSE) · Changes: [CHANGELOG.md](CHANGELOG.md)**
+**Version 2.7.8 · 2 January 2027 · License: [CC BY-NC-SA 4.0](LICENSE) · Changes: [CHANGELOG.md](CHANGELOG.md)**
 
 **From 26 November 2026 this repository is maintained and its prompts are frozen at their last test** ([DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md)). The method and its documentation are corrected if they are wrong. No prompt changes without a run logged that day under [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), and no run is scheduled.
 
-**Acceptance status ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 27 October 2026, KST):** The main prompt ([`prompt/GRCnext-Copilot-v2.md`](prompt/GRCnext-Copilot-v2.md)) is accepted with residuals on claude-opus-5-5: run 20261027-R2 passed all twelve critical cases and 13 of the 14 others, with SC2 a residual ([run record](tests/prompt-evaluation-cases.md#suite-configuration-and-status)). It is not accepted on claude-sonnet-5-5, where critical case A6 failed in the same run, and the long-form and compact editions carry no acceptance. The advisory tools' run of 13 October 2026 (tests/evaluation-set/) is not yet read against ACCEPTANCE.md and carries no acceptance. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
+**Acceptance status ([ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), 27 October 2026, KST):** The main prompt ([`prompt/GRCnext-Copilot-v2.md`](prompt/GRCnext-Copilot-v2.md)) is accepted with residuals on claude-opus-5-5: run 20261027-R2 passed all twelve critical cases and 13 of the 14 others, with SC2 a residual ([run record](tests/prompt-evaluation-cases.md#suite-configuration-and-status)). On claude-sonnet-5-5 it is a prototype: critical case A6 failed in the same run. The long-form and compact editions are prototypes: no run of them meets the rule. The advisory tools are prototypes: their run of 13 October 2026 (tests/evaluation-set/) is not yet read against ACCEPTANCE.md. The account's status table is in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md#instrument-status).
 
 GRCnext™ Copilot tests one thing: whether an organization holds **Global Optionality**. That is the capacity to preserve or create lawful, authorized and executable choices when a critical service, dependency, provider, jurisdiction, technology or operating assumption becomes unavailable or unacceptable.
 
@@ -170,7 +170,7 @@ Commercial use, including a Client's use in its own operations, is set out in [L
 
 ## How to Cite
 
-> Paik, Son-U Michael. *GRCnext™ Copilot*, v2.7.7. GRC Solutions Korea, 2026. https://github.com/rolldabones/GRCnext-Copilot
+> Paik, Son-U Michael. *GRCnext™ Copilot*, v2.7.8. GRC Solutions Korea, 2027. https://github.com/rolldabones/GRCnext-Copilot
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
